@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — The Circuit Journal</title>
+<meta name="description" content="Contact the editorial team at The Circuit Journal. We welcome story tips, corrections, feedback, and reader correspondence.">
+<link rel="canonical" href="https://thecircuitjournal.example/contact.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-top">
+    <span class="dateline" id="dateline"></span>
+    <span class="issue">Vol. III · Issue 47</span>
+  </div>
+  <div class="masthead-main">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">◐</span>
+      <span class="logo-text">The Circuit<em>Journal</em></span>
+    </a>
+    <p class="tagline">Independent reviews. No sponsored hype.</p>
+  </div>
+  <nav class="primary-nav">
+    <a href="index.html">Home</a>
+    <a href="articles/smartphone-fatigue.html">Smartphones</a>
+    <a href="articles/laptop-buyers-guide.html">Laptops</a>
+    <a href="articles/wireless-audio-truth.html">Audio</a>
+    <a href="articles/smart-home-reality.html">Smart Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <div class="page-wrap">
+    <h1>Contact the Editorial Team</h1>
+    <p class="lede">We welcome correspondence from readers — story tips, corrections, feedback on our reviews, or general thoughts about the consumer technology landscape.</p>
+
+    <h2>Get in touch</h2>
+    <p>The most reliable way to reach the editorial team is through the form below. We read every message, though we cannot always respond individually given the volume of correspondence we receive.</p>
+
+    <form class="contact-form" onsubmit="event.preventDefault(); document.getElementById('form-status').style.display='block';">
+      <div class="form-row">
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div class="form-row">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div class="form-row">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" required>
+      </div>
+      <div class="form-row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+      </div>
+      <button type="submit" class="form-submit">Send Message</button>
+      <p id="form-status" style="display:none; margin-top:16px; color: var(--accent); font-style: italic;">Thank you. Your message has been received.</p>
+    </form>
+
+    <h2>Story tips</h2>
+    <p>If you have information about a consumer technology story we should be covering — a product issue, an industry development, a manufacturer practice that warrants scrutiny — we welcome the tip. We treat tipster correspondence confidentially and do not share identifying information without explicit permission.</p>
+
+    <h2>Corrections</h2>
+    <p>If you have found an error in one of our articles, please let us know. We take corrections seriously. Substantial corrections are appended to the affected article with a clear notice indicating what changed and why.</p>
+
+    <h2>Press and partnership inquiries</h2>
+    <p>The Circuit Journal does not run sponsored content, accept review samples, or participate in affiliate programs. We are not seeking partnerships with product manufacturers, retailers, or marketing agencies. Inquiries of this kind are politely declined and not added to any mailing list.</p>
+
+    <h2>Mailing address</h2>
+    <p>Editorial correspondence may also be sent by post to the address provided upon request. Please use the form above to request our mailing address; we do not publish it openly to reduce unsolicited mail.</p>
+
+    <h2>Response times</h2>
+    <p>We aim to respond to substantive correspondence within five business days. Story tips, corrections, and reader questions are prioritized over general feedback.</p>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo-mark">◐</span>
+      <p>The Circuit Journal is an independent publication covering consumer technology. Founded 2023.</p>
+    </div>
+    <div class="footer-links">
+      <h5>Sections</h5>
+      <a href="articles/smartphone-fatigue.html">Smartphones</a>
+      <a href="articles/laptop-buyers-guide.html">Laptops</a>
+      <a href="articles/wireless-audio-truth.html">Audio</a>
+      <a href="articles/smart-home-reality.html">Smart Home</a>
+    </div>
+    <div class="footer-links">
+      <h5>The Journal</h5>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+    </div>
+    <div class="footer-meta">
+      <h5>Editorial Standards</h5>
+      <p>We adhere to a strict editorial code. Read our <a href="about.html">methodology</a> and <a href="privacy.html">privacy policy</a>.</p>
+    </div>
+  </div>
+  <div class="footer-base">
+    <span>© 2026 The Circuit Journal. All rights reserved.</span>
+    <span>Published independently · No sponsored content</span>
+  </div>
+</footer>
+
+<script>
+  const opts = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+  document.getElementById('dateline').textContent = new Date().toLocaleDateString('en-US', opts);
+</script>
+
+</body>
+</html>
